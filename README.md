@@ -1,3 +1,15 @@
+# MOVED: this repository is no longer maintained
+
+**This repository has moved to Roaa's GitLab and is not maintained here anymore.**
+
+New home: https://gitlab.roaa.tech/public-projects/php-simple-orm
+
+The content of this branch was removed on 2026-12-21. The full history is kept in the git history of this repository and on the new GitLab home. Do not open issues or pull requests here.
+
+(Contact: Roaa Tech.)
+
+---
+
 [![PHP](https://img.shields.io/badge/PHP-5.4+-4F5B93.svg)]()
 [![Packagist](https://img.shields.io/packagist/v/itvisionsy/simple-orm.svg)](https://packagist.org/packages/itvisionsy/simple-orm)
 [![Build Status](https://travis-ci.org/itvisionsy/php-simple-orm.svg?branch=master)](https://travis-ci.org/itvisionsy/php-simple-orm)
